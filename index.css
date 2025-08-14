@@ -1,0 +1,120 @@
+body {
+    font-family: Helvetica;
+    font-size: 22px;
+    color: seashell;
+    background-color: black;
+    opacity: 0.9;
+}
+
+.navi li {
+    display: inline-flex;
+    justify-content: space-between;
+    text-decoration: underline;
+    position: relative;
+    left: 980px;
+}
+
+.headset {
+    display: inline-flex;
+    height: 69px;
+    border-bottom: 1px solid seashell;
+    width: 100%;
+    position: fixed;
+    background-color: black;
+    margin-top: -10px;
+}
+
+#logo {
+    height: 50px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.mission {
+    background-image: url("file:///C:/Users/neha4/Desktop/Codecademy/Projects/TeaCozy/resources/img-mission-background.jpg");
+    height: 700px;
+    width: 1200px;
+    margin-left: 140px;
+}
+
+.our {
+    position: relative;
+    top: 350px;
+    text-align: center;
+    background-color: black;
+}
+
+.month {
+    text-align: center;
+}
+
+
+.res, .pro {
+    height: 200px;
+    width: 300px;
+}
+
+.pic, .pics {
+    display: inline-flex;
+}
+
+.pic {
+    position: relative;
+    left: 150px;
+}
+
+.pics {
+    position: relative;
+    left: 350px;
+}
+
+.locas {
+    text-align: center;
+    position: relative;
+    top: 80px;
+}
+
+.loci-1, .loci-2, .loci-3 {
+    height: 250px;
+    width: 300px;
+    display: inline-block;
+    background-color: black;
+    position: relative;
+    top: 100px;
+    left: 50px;
+    text-align: center;
+}
+
+.loci {
+    background-image: url("file:///C:/Users/neha4/Desktop/Codecademy/Projects/TeaCozy/resources/img-locations-background.jpg");
+    height:500px ;
+    width: 1200px;
+    margin-left: 150px;
+}
+
+.foot {
+    text-align: center;
+}
+
+.loci-3 {
+    position: relative;
+    left: 200px;
+}
+
+.loci-2 {
+    position: relative;
+    left: 150px;
+}
+
+.loci-1 {
+    position:relative;
+    left: 100px;
+}
+
+.cap {
+    position:relative;
+    left: 70px;
+    top: 10px;
+}
+
+
